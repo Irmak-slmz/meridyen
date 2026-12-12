@@ -58,6 +58,10 @@ Arduino kütüphaneleri: NimBLE-Arduino 2.x, Adafruit GFX, Adafruit SSD1306.
 - [@Irmak-slmz](https://github.com/Irmak-slmz)
 - [@ilaydaaltun0712-prog](https://github.com/ilaydaaltun0712-prog)
 
+## Lisans
+
+Projenin kodu ve eğitilmiş modeli [GNU AGPL-3.0](LICENSE) ile lisanslanmıştır. Harita verisi ve tarihî yer özetleri aşağıda belirtilen kendi lisanslarına tabidir.
+
 ## Üçüncü taraf bileşenler
 
 Nesne tanıma modeli [Ultralytics YOLOv8](https://github.com/ultralytics/ultralytics) (AGPL-3.0) ile eğitildi. Harita verisi © [OpenStreetMap](https://www.openstreetmap.org/copyright) katkıcıları (ODbL). Tarihî yer özetleri Türkçe Vikipedi kaynaklıdır (CC BY-SA 4.0). Kullanırken bu lisansların koşullarına uyun.
