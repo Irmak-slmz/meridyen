@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Meridyen</string>
+    <string name="app_tagline">Akıllı Baston Asistanı</string>
+
+    <!-- Modül adları -->
+    <string name="module_cane">Baston bağlantısı</string>
+    <string name="module_camera">Kamera</string>
+    <string name="module_ai">Yapay zekâ</string>
+    <string name="module_gps">GPS</string>
+    <string name="module_walk">Yürüyüş oturumu</string>
+    <string name="module_settings">Ayarlar</string>
+    <string name="module_history">Geçmiş</string>
+
+    <!-- Durumlar -->
+    <string name="state_not_implemented">Henüz geliştirilmedi (Aşama %1$d)</string>
+    <string name="state_inactive">Kapalı</string>
+    <string name="state_in_progress">Hazırlanıyor</string>
+    <string name="state_active">Etkin</string>
+    <string name="state_error">Hata: %1$s</string>
+    <string name="walk_idle">Oturum yok</string>
+    <string name="walk_active_prototype">Prototip oturum etkin · %1$s</string>
+    <string name="settings_summary">Konuşma, ses ve gizlilik tercihleri</string>
+    <string name="history_summary">Yürüyüş oturumları ve olaylar</string>
+
+    <!-- Eylemler -->
+    <string name="action_start_walk">Yürüyüşü başlat</string>
+    <string name="action_stop_walk">Yürüyüşü durdur</string>
+    <string name="action_open">%1$s ekranını aç</string>
+    <string name="action_back">Geri dön</string>
+
+    <string name="prototype_banner_title">Prototip sürüm</string>
+    <string name="prototype_banner_body">Baston, kamera, yapay zekâ ve GPS henüz bağlı değildir. Yürüyüş oturumu yalnızca arayüz prototipidir ve sizi engellere karşı uyarmaz. Bastonunuzu her zaman kullanın.</string>
+
+    <string name="coming_soon_title">%1$s</string>
+    <string name="coming_soon_body">Bu özellik Aşama %1$d kapsamında geliştirilecektir. Şu anda çalışan bir işlevi yoktur.</string>
+    <string name="system_status_heading">Sistem durumu</string>
+    <string name="quick_access_heading">Hızlı erişim</string>
+    <string name="greeting">Merhaba</string>
+    <string name="header_summary">Baston bağlantı ve destek özelliklerinin durumunu buradan takip et.</string>
+    <string name="app_logo_description">Meridyen uygulama simgesi</string>
+    <string name="connection_waiting">Baston bekleniyor</string>
+    <string name="connection_summary">Bağlantı durumu: %1$s</string>
+
+    <string name="device_heading">Cihaz durumu</string>
+    <string name="device_name">ESP32-S3 akıllı baston</string>
+    <string name="device_accessibility">ESP32-S3 cihaz durumu. %1$s. BLE ve pil bilgisi henüz alınmıyor.</string>
+    <string name="metric_ble">BLE bağlantısı</string>
+    <string name="metric_battery">Pil seviyesi</string>
+    <string name="metric_last_data">Son veri</string>
+    <string name="waiting_data">Veri bekleniyor</string>
+    <string name="no_data_yet">Henüz veri alınmadı</string>
+
+    <string name="sensors_heading">Sensörler</string>
+    <string name="sensors_summary">Canlı sensör verileri baston bağlandığında gösterilir.</string>
+    <string name="sensor_ultrasonic">Ultrasonik sensör</string>
+    <string name="sensor_ultrasonic_detail">Mesafe ölçümü · ESP32-S3</string>
+    <string name="sensor_imu">MPU6050 hareket sensörü</string>
+    <string name="sensor_imu_detail">İvme ve yönelim</string>
+    <string name="sensor_vibration">Titreşim motorları</string>
+    <string name="sensor_vibration_detail">Baston üzerindeki uyarılar</string>
+
+    <string name="ai_heading">Görüntü algılama</string>
+    <string name="ai_summary">Kamera ve cihaz içi yapay zekâ durumu</string>
+    <string name="object_detection">Nesne algılama</string>
+    <string name="model_name">Yapay zekâ modeli</string>
+    <string name="model_not_configured">Henüz yapılandırılmadı</string>
+    <string name="action_open_detection">Algılama ekranını aç</string>
+    <string name="ai_details">Kamera ve model ayrıntıları</string>
+
+    <string name="quick_access_summary">Henüz hazır olmayan özellikler bilgi ekranı açar.</string>
+    <string name="quick_detection">Görüntü algılama</string>
+    <string name="quick_detection_detail">Kamera ve nesne algılama durumu</string>
+    <string name="quick_voice">Sesli asistan</string>
+    <string name="quick_voice_detail">Konuşma ve sesli komutlar</string>
+    <string name="quick_navigation">Navigasyon</string>
+    <string name="quick_navigation_detail">Konum ve rota desteği</string>
+    <string name="quick_emergency">Acil yardım</string>
+    <string name="quick_emergency_detail">Acil yardım işlevi henüz etkin değil</string>
+    <string name="quick_access_accessibility">%1$s. %2$s. Henüz geliştirilmedi; bilgi ekranı açılır.</string>
+    <string name="action_opens_info">Bilgi ekranını açar</string>
+    <string name="walk_accessibility">Yürüyüş oturumu. %1$s</string>
+    <string name="action_dismiss">Kapat</string>
+
+    <string name="tab_home">Ana Sayfa</string>
+    <string name="home_compact_summary">Çevreni canlı görüntüyle keşfet.</string>
+    <string name="home_navigation_heading">Navigasyon</string>
+    <string name="home_navigation_summary">Hedef, rota ve yönlendirme durumu</string>
+    <string name="home_navigation_target">Hedef ara</string>
+    <string name="home_navigation_not_ready">Hedef arama şu anda kullanılamıyor</string>
+    <string name="home_navigation_unavailable">Navigasyon servisi bağlı değil. Konum, harita, rota oluşturma ve sesli rota komutları henüz kullanılamıyor.</string>
+    <string name="home_navigation_no_route_data">Aktif rota, mesafe veya yönlendirme verisi yok.</string>
+    <string name="home_voice_heading">Sesli asistan</string>
+    <string name="home_voice_summary">Eller serbest komut erişimi</string>
+    <string name="home_voice_unavailable_button">Sesli komutları Harita sekmesinde aç</string>
+    <string name="home_voice_unavailable">Türkçe sesli komutlar Harita sekmesinde, yalnızca kullanıcı başlattığında dinlenir; sürekli mikrofon dinlemesi yapılmaz.</string>
+    <string name="tab_map">Harita</string>
+    <string name="tab_history">Geçmiş</string>
+    <string name="tab_settings">Ayarlar</string>
+
+    <string name="detection_title">Görüntü algılama</string>
+    <string name="detection_subtitle">Canlı kamera önizlemesi ve cihaz içi model durumu</string>
+    <string name="camera_start">Kamerayı başlat</string>
+    <string name="camera_stop">Kamerayı durdur</string>
+    <string name="camera_permission_denied">Kamera izni verilmedi. Canlı görüntüyü açmak için kamera izni gerekir.</string>
+    <string name="camera_connection_status">Kamera bağlantısı</string>
+    <string name="camera_analysis_heading">CameraX aktarımı</string>
+    <string name="camera_analysis_frames">Analiz edilen kare</string>
+    <string name="camera_analysis_fps">ImageAnalysis FPS</string>
+    <string name="camera_analysis_format">Giriş / dönüş</string>
+    <string name="camera_analysis_frame_age">Yaklaşık kare yaşı</string>
+    <string name="camera_analysis_age_note">Kamera zaman damgasından Android analiz aşamasına yaklaşık süredir. Host ile emulator arasındaki toplam gecikme değildir.</string>
+    <string name="camera_streaming">Canlı görüntü</string>
+    <string name="camera_stopped">Durduruldu</string>
+    <string name="camera_starting">Başlatılıyor</string>
+    <string name="camera_error">Kamera hatası</string>
+    <string name="camera_not_started">Başlatılmadı</string>
+    <string name="model_status">Model durumu</string>
+    <string name="inference_heading">Algılama ölçümleri</string>
+    <string name="metric_detection_count">Tespit edilen nesne</string>
+    <string name="metric_ai_fps">AI FPS</string>
+    <string name="metric_inference_time">Inference süresi</string>
+    <string name="metric_unavailable">—</string>
+    <string name="metric_milliseconds">%1$d ms</string>
+    <string name="no_objects_found">Bu karede nesne algılanmadı.</string>
+    <string name="detection_overlay_description">Gerçek model sonuçlarına ait %1$d nesne kutusu.</string>
+    <string name="class_person">Kişi</string>
+    <string name="class_car">Araba</string>
+    <string name="class_bicycle">Bisiklet</string>
+    <string name="class_motorcycle">Motosiklet</string>
+    <string name="class_bollard">Duba</string>
+    <string name="class_trash_bin">Çöp kutusu</string>
+    <string name="class_pole">Direk</string>
+</resources>
+

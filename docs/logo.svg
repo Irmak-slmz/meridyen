@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72" width="512" height="512" role="img" aria-label="Meridyen logosu: beyaz baston ve sinyal dalgaları">
+  <rect x="18" y="18" width="72" height="72" rx="16" fill="#0B1220"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M44,36 Q44,28 52,28 Q60,28 60,36 L60,80" stroke="#FFFFFF" stroke-width="6"/>
+    <path d="M60,66 L60,74" stroke="#E53935" stroke-width="6" stroke-linecap="butt"/>
+    <path d="M68,48 Q74,54 68,60 M74,42 Q84,54 74,66" stroke="#FFC629" stroke-width="3"/>
+  </g>
+</svg>

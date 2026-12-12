@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Stilize beyaz baston ve kırmızı bant (uluslararası beyaz baston sembolü) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:pathData="M44,36 Q44,28 52,28 Q60,28 60,36 L60,80" />
+    <path
+        android:strokeColor="#E53935"
+        android:strokeWidth="6"
+        android:pathData="M60,66 L60,74" />
+    <path
+        android:strokeColor="#FFC629"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M68,48 Q74,54 68,60 M74,42 Q84,54 74,66" />
+</vector>

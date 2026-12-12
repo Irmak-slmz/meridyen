@@ -1,0 +1,31 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.keystore
+*.jks
+secrets.properties
+# Model dosyaları büyük olabilir; ayrı dağıtılır
+app/src/main/assets/models/*.tflite
+
+# Yerel ortam, günlük ve kişisel görüntüler
+.venv*/
+.kotlin/
+__pycache__/
+logs/
+artifacts/
+/hierarchy.xml
+/window.xml
+/*.png
+*.apk
+
+# Kullanılmayan eski RF-DETR çıktıları (GitHub 100 MB sınırını aşar) ve yinelenen model
+/model_export/*
+!/model_export/yolov8n/
+/model_export/yolov8n/*.onnx
