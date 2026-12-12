@@ -55,8 +55,8 @@ Arduino kütüphaneleri: NimBLE-Arduino 2.x, Adafruit GFX, Adafruit SSD1306.
 
 ## Geliştiriciler
 
-- [@Irmak-slmz](https://github.com/Irmak-slmz)
-- [@ilaydaaltun0712-prog](https://github.com/ilaydaaltun0712-prog)
+- **Irmak Solmaz** · [@Irmak-slmz](https://github.com/Irmak-slmz)
+- **İlayda Altun** · [@ilaydaaltun0712-prog](https://github.com/ilaydaaltun0712-prog)
 
 ## Lisans
 
